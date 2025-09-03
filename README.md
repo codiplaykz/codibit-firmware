@@ -1,0 +1,2 @@
+# codibit-firmware
+CodiBit Firmware
